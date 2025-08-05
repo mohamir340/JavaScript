@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This keyword</h1>
+    <h3>we use this keyword in an object mathed to access the property of the same object</h3>
+    <script>
+        var obj ={
+            name:'Ali',
+            class:10,
+            marks:204,
+            scl:function(){
+            return this.name+" "+this.marks;
+
+            }
+        }
+        document.write(obj.scl());
+        // once more
+
+    let a={
+        name:'saim',
+        class:'six',
+        intro:function(){
+            console.log(`my Nephew Name is ${this.name} and he read in Class ${this.class}`)
+        }
+    }
+    a.intro();
+
+
+
+
+
+
+  
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Getter Mathed</h1>
+    <script>
+        const student = {
+
+// data property
+firstName: 'Monica',
+
+// accessor property(getter)
+get getName() {
+    return this.firstName;
+}
+};
+
+// accessing data property
+document.write(student.firstName); // Monica
+
+document.write("<br><br>")
+
+// accessing getter methods
+document.write(student.getName); // Monica
+
+// trying to access as a method
+//console.log(student.getName()); // error
+
+
+let asim={
+    name:'Ali Hassn',
+    class:'mcs',
+    marks:307,
+    get hello(){
+        return this.marks;
+    }
+}
+ console.log(asim.class);
+ console.log(asim.hello)
+
+
+
+
+
+ let Game={
+    captan:'Babar',
+    Bowler:'Shoab Akhtar',
+    Fielder:'Shadab',
+    get Team(){
+        return this.Fielder;
+    }
+
+ }
+
+ //access data property
+ console.log(Game.captan);
+
+ //Accessor Mathed
+ console.log(Game.Team);
+
+
+
+
+
+
+ let iran={
+    good:'Country',
+    Qasim:'Brave man',
+    wakas:"good Develper ",
+    get Yahoo(){
+        return this.wakas;
+    }
+
+ }
+
+ //access property
+ console.log(iran.Qasim);
+ //Accessor property
+
+ console.log(iran.Yahoo)
+
+    </script>
+</body>
+</html>

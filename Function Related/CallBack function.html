@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Call Back Function</h1>
+    <script>
+        // function
+function greet(name,callback) {
+    console.log('Hi' + ' ' + name);
+    callback();
+}
+
+// callback function
+function callMe() {
+    console.log('I am callback function');
+}
+
+// passing function as an argument
+greet('Peter', callMe);
+
+
+function ali(){
+    document.write("good")
+}
+
+
+function sum(){
+document.write("my name is khan")
+}
+
+
+
+function add(a,b,call){
+    document.write(a+b);
+    call()
+
+}
+add(23,43,sum);
+add(22,46,sum)
+    </script>
+</body>
+</html>

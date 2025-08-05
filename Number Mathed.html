@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Number Mathed</h1>
+    <script>
+        //Number()
+        var a=true;
+        var b=Number(a);
+        document.write(b+40+"<br>")
+       // document.write(a+"<br>");
+        document.write(typeof b);
+
+        document.write("<br><br>");
+
+        //parseInt()
+        var a='10 20 30';
+        var b=parseInt(a);
+        document.write(b+"<br><br>");
+        document.write(typeof b);
+        document.write("<br><br>");
+
+        //parsefloat()
+        var a='10.35';
+        var b=parseFloat(a);
+        document.write(b+"<br><br>");
+        document.write(typeof b);
+        
+        document.write("<br><br>");
+
+        //isInteger()
+        var a=-4;
+        var b=Number.isInteger(a);
+        document.write(b);
+        document.write("<br><br>");
+
+        //isFinite()
+        var a=34.5;
+        var b=Number.isFinite(a);
+        document.write(b);
+        
+        document.write("<br><br>");
+
+    //toFixed();
+      var a=23.345456;
+      var b=a.toFixed(4);
+      document.write(b);
+      document.write("<br><br>");
+
+      //toPrecision()
+      var a=3.24567;
+      var b= a.toPrecision(2);
+      document.write(b)
+
+    </script>
+</body>
+</html>

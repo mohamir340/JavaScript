@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Some And Every</h1>
+<script>
+// some 
+//if one value is match than return true
+    var a=[11,10,6,8,15,17];
+    document.write(a+"<br>");
+    var b=a.some(check);
+    document.write(b);
+    function check(age){
+       return age>=12;
+    }
+    document.write("<br><br>")
+    //every
+// every main har value ka true hona lazmi hai
+var age=[12,15,13,18,19,20];
+document.write(age+"<br>");
+var c=age.every(checkAdult);
+document.write(c);
+
+function checkAdult(check){
+    return check>=15;
+}
+</script>
+</body>
+</html>

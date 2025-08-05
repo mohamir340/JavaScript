@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>map with Array of Object</h1>
+    <script>
+      
+      var obj=[
+        {fname:'ali',lname:'Hassan'},
+        {fname:'yahoo',lname:'jani'},
+        {fname:'alizy',lname:'wao'},
+        {name:'asim',lname:'haha'},
+      ]
+        var b=obj.map(function(x){
+            return x.fname +" "+x.lname;
+        });
+        document.write(b)
+    </script>
+</body>
+</html>

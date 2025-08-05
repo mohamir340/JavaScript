@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>find and findIndex</h1>
+    <script>
+        //find Element
+        var ages=[11,15,62,14,16,15];
+        document.write(ages+"<br>");
+        var adult=ages.find(check);
+        document.write(adult);
+
+        function check(a){
+            return a>=20;
+        }
+        document.write("<br><br><br><br>");
+
+//findIndex
+
+
+var score=[11,14,54,23,65,67,58];
+document.write(score+"<br>");
+
+var test=score.findIndex(ali);
+document.write(test);
+
+function ali(s){
+    return s>=40
+}
+
+
+
+
+    </script>
+</body>
+</html>

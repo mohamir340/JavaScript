@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Object </h1>
+    <script>
+        let obj={
+            name:"Asim",
+            class:"Mcs",
+            RollNo:12,
+            salary:2200,
+            std:["zain","ayan","Aliza"],
+            fruit:function(){
+                return "apple"
+            },
+            fullName:function(){
+               return this. name +" "+this.class
+            }
+        }
+        console.log(obj);
+        document.write(obj.name+"<br>");
+        console.log(obj.std[1]);
+        console.log(obj.fruit);
+        document.write(obj.fullName());
+    </script>
+</body>
+</html>

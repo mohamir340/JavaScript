@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        <h1>Constracter Function</h1>
+        <script>
+            // constructor function
+function Person () {
+    this.name = "John",
+    this.age = 23
+}
+
+// create an object
+const person = new Person();
+
+// print object attributes
+console.log(person.name);
+console.log(person.age);
+
+// Output:
+// John
+// 23
+
+ function check(){
+    this.class='mcs',
+    this.marks=304
+ }
+ let a = new check();
+
+ console.log(a.class);
+ console.log(a.marks);
+
+
+ function Asim(){
+    this.country='Pak',
+    this.game='Cricket'
+ }
+
+ const b=new Asim();
+ document.write(b.country+"<br>");
+ document.write(b.game)
+
+        </script>
+    </h1>
+</body>
+</html>

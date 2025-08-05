@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Map Filter and Reduce Mathed</h1>
+    <script>
+//map mathed
+
+var ary=[2,4,6,8];
+var b=ary.map((element)=>{
+   return element *5;
+});
+
+document.write(b+"<br>");
+
+
+
+//filter mathed
+
+
+var arry=[18,12,3,4,5,6,true,'asim'];
+var a=arry.filter((element)=>{
+      return element % 2==0;
+})
+document.write(a+"<br>");
+
+//reduce mathed
+var arrr=[1,2,3,44,55,66,7,87];
+var s= arrr.reduce((a,b)=>{
+    return a+b;
+
+})
+document.write(s)
+
+
+    </script>
+</body>
+</html>

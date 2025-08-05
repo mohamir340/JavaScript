@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // what is difference b/w null and undefined?
+        let nul=null;
+        console.log(nul);
+        console.log(typeof nul);
+
+
+        let undef;
+        console.log(undef);
+        console.log(typeof undef);
+
+
+        //what is purpose of typeof operator in js?
+        let name='asim';
+        console.log(name)
+        console.log(typeof name);
+
+
+        // what is the result of typeof null in js?
+               let a=null;
+                console.log(typeof a)  //object
+
+        // convert a string into a number?
+
+             let num='10';
+             console.log(num)
+             console.log(typeof num);
+             console.log(typeof+num);
+             console.log(typeof Number(num))
+
+            // convert a number into a string?
+            let str=20;
+            console.log(str);
+            console.log(typeof str);
+            console.log(typeof String(str));
+
+            //parseInt and ParseFloat Section
+                    //  ParseInt is use to parse a string and convert it to an integer.
+                    let myString ='42';
+                    console.log( myString);
+                    console.log(  parseInt(myString));
+                    console.log( typeof parseInt(myString));
+              
+            // ParseFloat:
+                  //  parseFloat is use to parse a string and convert it to a floating-point.
+
+
+                  let myStr ='42.5';
+                    console.log( myStr);
+                    console.log(  parseFloat(myStr));
+                    console.log( typeof parseFloat(myStr));
+
+
+                    //here are some example
+                    console.log(parseInt('123'));
+                    console.log(parseInt('123',10));
+                    console.log(parseInt('    123'));
+                    console.log(parseInt('055'));
+                    console.log(parseFloat('055'));
+                    console.log(parseInt('12.6'));
+
+                    console.log(parseFloat('12.6'));
+
+
+
+                    //? when we will not get output
+                    console.log(parseInt('$123'))
+                    console.log(parseInt('-123'))
+                    console.log(parseInt('xyz'))
+
+                    //about Nan and isNaN
+                    console.log(isNaN('Asim'));
+                    console.log(isNaN('6'));
+                    console.log(isNaN(4));
+
+
+                    //NaN == NaN, why it is False?
+
+                    if(3==3){
+                        console.log('both are equall')
+                    }else{
+                        console.log('both are not Equall')
+                    }
+
+
+                   //false because there origin is not same
+                    if(NaN==NaN){
+                        console.log('both are equall')
+                    }else{
+                        console.log('not Equall')
+                    }
+
+
+                    //reason
+
+                    console.log(isNaN('6'));
+                    console.log(isNaN(4));
+
+
+
+
+
+
+
+                        
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

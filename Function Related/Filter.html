@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>filter</h1>
+    <script>
+        var age=[11,16,12,15,19,22,17];
+        document.write(age+"<br>");
+        var b=age.filter(check);
+        document.write(b);
+
+        function check(s){
+            return s>=15;
+        }
+    </script>
+</body>
+</html>

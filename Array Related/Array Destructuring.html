@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Array Destructuring</h1>
+    <script>
+        let ary=['php','js','java','React','html'];
+
+       // console.log(a[1]);
+       //es5
+    //    let a1=ary[0];
+    //    let a2=ary[1];
+    //    let a3=ary[2];
+    //    let a4=ary[3];
+    //    document.write(a4);
+
+
+       document.write("<br><br>");
+//es6
+
+var [a1,a2,a3,a4,a5]=ary;
+document.write(a2+"<br>");
+var [a1, , , ,a5]=ary;
+document.write(a5+"<br>");
+//using spread Operator
+ var [s,...b]=ary;
+ document.write(b)
+
+      
+    </script>
+</body>
+</html>
